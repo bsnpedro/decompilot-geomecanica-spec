@@ -1,0 +1,337 @@
+{
+  "description": "Caso híbrido Nível 2 com poço direcional (MCM), pontos de pressão de poros de PDF, calibração de K por LOT e auditoria de FIT.",
+  "input": {
+    "schema_version": "1.0.0",
+    "mode": "auto",
+    "well": {
+      "well_name": "SINTETICO-LOT-PDF",
+      "environment": "offshore",
+      "depth_reference": "RKB",
+      "air_gap_m": 25.0,
+      "water_depth_m": 300.0,
+      "fluid_density_gcc": 1.025
+    },
+    "trajectory": [
+      {
+        "md_m": 325.0,
+        "inclination_deg": 0.0,
+        "azimuth_deg": 0.0
+      },
+      {
+        "md_m": 1000.0,
+        "inclination_deg": 5.0,
+        "azimuth_deg": 45.0
+      },
+      {
+        "md_m": 1800.0,
+        "inclination_deg": 15.0,
+        "azimuth_deg": 45.0
+      },
+      {
+        "md_m": 2500.0,
+        "inclination_deg": 15.0,
+        "azimuth_deg": 45.0
+      }
+    ],
+    "lithology": [
+      {
+        "top_md_m": 325.0,
+        "base_md_m": 1400.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 1400.0,
+        "base_md_m": 2200.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 2200.0,
+        "base_md_m": 2300.0,
+        "lithology": "Sandstone",
+        "is_seal": false,
+        "is_flow_zone": true
+      },
+      {
+        "top_md_m": 2300.0,
+        "base_md_m": 2500.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      }
+    ],
+    "pore_pressure_points": [
+      {
+        "depth_m": 1500.0,
+        "depth_axis": "TVD",
+        "value": 9.2,
+        "unit": "ppg",
+        "source": "Relatório de Perfuração (Mud Weight)"
+      },
+      {
+        "depth_m": 2150.0,
+        "depth_axis": "TVD",
+        "value": 10.4,
+        "unit": "ppg",
+        "source": "Teste MDT (PDF)"
+      }
+    ],
+    "integrity_tests": [
+      {
+        "well_id": "SINTETICO-LOT-PDF",
+        "test_id": "LOT-SAPATA-1",
+        "test_type": "LOT",
+        "md_m": 1200.0,
+        "tvd_m": 1197.0,
+        "emw_ppg": 12.6,
+        "source": "Relatório LOT (PDF)"
+      },
+      {
+        "well_id": "SINTETICO-LOT-PDF",
+        "test_id": "FIT-SAPATA-2",
+        "test_type": "FIT",
+        "md_m": 1800.0,
+        "tvd_m": 1780.0,
+        "emw_ppg": 13.2,
+        "source": "Relatório FIT (PDF)"
+      }
+    ],
+    "geomechanics_params": {
+      "grid_step_m": 5.0,
+      "overburden_top_model": "amoco",
+      "fracture_model": "litologia_poisson",
+      "calibrate_k_from_lots": true
+    },
+    "plug_criteria": {
+      "influx_density_ppg": 1.6,
+      "safety_margin_ppg": 0.5,
+      "min_window_thickness_md_m": 30.0,
+      "require_above_reservoir": true,
+      "use_multi_zone_envelope": true,
+      "apply_lithology_seal_filter": true,
+      "apply_dls_filter": true
+    }
+  },
+  "expected": {
+    "schema_version": "1.0.0",
+    "data_tier_used": "level_2_pdf_hybrid",
+    "well_metadata": {
+      "well_name": "SINTETICO-LOT-PDF",
+      "environment": "offshore",
+      "depth_reference": "RKB",
+      "air_gap_m": 25.0,
+      "water_depth_m": 300.0,
+      "fluid_density_gcc": 1.025
+    },
+    "parameters_used": {
+      "overburden_top_model": "amoco",
+      "fracture_model": "lot_calibrated_k",
+      "poisson_ratio": 0.33,
+      "stress_ratio_k": 0.4938,
+      "influx_density_ppg": 1.6,
+      "safety_margin_ppg": 0.5,
+      "min_safety_factor": null,
+      "min_window_thickness_md_m": 30.0,
+      "require_above_reservoir": true,
+      "require_above_all_flow_zones": false,
+      "apply_lithology_seal_filter": true,
+      "apply_dls_filter": true,
+      "max_dls_deg_30m": 3.0
+    },
+    "geomechanical_ceiling": {
+      "exists": true,
+      "min_safe_md_m": 1703.11,
+      "min_safe_tvd_m": 1690.69,
+      "crossing_grad_ppg": 13.407,
+      "limiting_flow_zone": "Sandstone",
+      "safety_margin_ppg": 0.5
+    },
+    "flow_zones_evaluated": [
+      {
+        "zone_id": "Sandstone",
+        "top_md_m": 2200.0,
+        "top_tvd_m": 2172.361,
+        "reservoir_pp_ppg": 10.4,
+        "reservoir_p_psi": 3849.77,
+        "pressure_source": "perfil_grad_poros",
+        "source": "Tabela geológica (MD 2200.0 m)"
+      }
+    ],
+    "approved_geo_windows": [
+      {
+        "top_md_m": 1705.0,
+        "base_md_m": 2195.0,
+        "thickness_md_m": 490.0,
+        "top_tvd_m": 1692.55,
+        "base_tvd_m": 2167.53,
+        "thickness_tvd_m": 474.98,
+        "min_margin_ppg": 0.515,
+        "mean_margin_ppg": 2.212,
+        "min_margin_psi": 148.6,
+        "min_safety_factor": 1.04,
+        "max_grad_pip_ppg": 12.895,
+        "min_grad_frat_ppg": 13.41,
+        "max_dls_deg_30m": 0.375,
+        "all_seal_lithology": true,
+        "limiting_flow_zone": "Sandstone"
+      }
+    ],
+    "fit_lot_audit": {
+      "records": [
+        {
+          "Poço": "SINTETICO-LOT-PDF",
+          "Ensaio": "LOT-SAPATA-1",
+          "Tipo": "LOT",
+          "TVD (m)": 1197.0,
+          "EMW Ensaio (ppg)": 12.6,
+          "Grad_Fratura Modelo (ppg)": 12.6,
+          "Grad_Poros Modelo (ppg)": 8.864,
+          "Delta (FG - Ensaio) (ppg)": 0.0,
+          "Consistente": true,
+          "Status": "CALIBRADO (|FG - LOT| <= 0.35 ppg)"
+        },
+        {
+          "Poço": "SINTETICO-LOT-PDF",
+          "Ensaio": "FIT-SAPATA-2",
+          "Tipo": "FIT",
+          "TVD (m)": 1780.0,
+          "EMW Ensaio (ppg)": 13.2,
+          "Grad_Fratura Modelo (ppg)": 13.546,
+          "Grad_Poros Modelo (ppg)": 9.717,
+          "Delta (FG - Ensaio) (ppg)": 0.346,
+          "Consistente": true,
+          "Status": "CONSISTENTE (FG >= FIT)"
+        }
+      ],
+      "all_consistent": true
+    },
+    "summary": {
+      "sample_count": 436,
+      "md_min_m": 325.0,
+      "md_max_m": 2500.0,
+      "tvd_min_m": 325.0,
+      "tvd_max_m": 2462.14,
+      "obg_median_ppg": 16.901,
+      "pp_median_ppg": 9.094,
+      "fg_median_ppg": 12.949,
+      "approved_windows_count": 1,
+      "total_approved_md_m": 490.0
+    },
+    "sample_profile_checkpoints": [
+      {
+        "md_m": 325.0,
+        "tvd_m": 325.0,
+        "tvd_bml_m": 0.0,
+        "dls_deg_30m": 0.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 7.896,
+        "grad_obg_ppg": 7.896,
+        "grad_pp_ppg": 7.896,
+        "grad_fg_ppg": 7.896,
+        "grad_pip_ppg": 60.4208,
+        "margin_ppg": -52.5248,
+        "margin_psi": -2908.82,
+        "safety_factor": 0.1307,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Sandstone",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "TRANSICAO_HIDROSTATICO_PDF"
+      },
+      {
+        "md_m": 870.0,
+        "tvd_m": 869.309,
+        "tvd_bml_m": 544.309,
+        "dls_deg_30m": 0.179,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.308,
+        "grad_obg_ppg": 15.2317,
+        "grad_pp_ppg": 8.5001,
+        "grad_fg_ppg": 11.8239,
+        "grad_pip_ppg": 23.5908,
+        "margin_ppg": -11.7669,
+        "margin_psi": -1743.04,
+        "safety_factor": 0.5012,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Sandstone",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "TRANSICAO_HIDROSTATICO_PDF"
+      },
+      {
+        "md_m": 1415.0,
+        "tvd_m": 1407.32,
+        "tvd_bml_m": 1082.32,
+        "dls_deg_30m": 0.301,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.4021,
+        "grad_obg_ppg": 16.9061,
+        "grad_pp_ppg": 9.0971,
+        "grad_fg_ppg": 12.9529,
+        "grad_pip_ppg": 15.1838,
+        "margin_ppg": -2.2309,
+        "margin_psi": -534.99,
+        "safety_factor": 0.8531,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Sandstone",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "TRANSICAO_HIDROSTATICO_PDF"
+      },
+      {
+        "md_m": 1960.0,
+        "tvd_m": 1940.538,
+        "tvd_bml_m": 1615.538,
+        "dls_deg_30m": 0.289,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.4438,
+        "grad_obg_ppg": 17.6496,
+        "grad_pp_ppg": 10.0133,
+        "grad_fg_ppg": 13.7838,
+        "grad_pip_ppg": 11.4513,
+        "margin_ppg": 2.3325,
+        "margin_psi": 771.28,
+        "safety_factor": 1.2037,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Sandstone",
+        "geo_approved": true,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "PONTOS_PDF_INTERPOLADOS"
+      },
+      {
+        "md_m": 2500.0,
+        "tvd_m": 2462.138,
+        "tvd_bml_m": 2137.138,
+        "dls_deg_30m": 0.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.4672,
+        "grad_obg_ppg": 18.2453,
+        "grad_pp_ppg": 10.4,
+        "grad_fg_ppg": 14.2737,
+        "grad_pip_ppg": null,
+        "margin_ppg": null,
+        "margin_psi": null,
+        "safety_factor": null,
+        "above_reservoir": false,
+        "limiting_flow_zone": null,
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "PONTOS_PDF_PATAMAR"
+      }
+    ],
+    "warnings": []
+  }
+}

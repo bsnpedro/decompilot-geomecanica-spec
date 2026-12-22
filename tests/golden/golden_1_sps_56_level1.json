@@ -1,0 +1,500 @@
+{
+  "description": "Poço real offshore 1-SPS-56 no Nível 1 (sem LAS/DLIS): trajetória + tabela geológica com 3 zonas de fluxo.",
+  "input": {
+    "schema_version": "1.0.0",
+    "mode": "auto",
+    "well": {
+      "well_name": "1-SPS-56",
+      "environment": "offshore",
+      "depth_reference": "RKB",
+      "air_gap_m": 25.0,
+      "water_depth_m": 234.0,
+      "fluid_density_gcc": null
+    },
+    "trajectory": [
+      {
+        "md_m": 259.0,
+        "tvd_m": 259.0,
+        "inclination_deg": 0.0,
+        "azimuth_deg": 0.0,
+        "dls_deg_30m": 0.0
+      },
+      {
+        "md_m": 300.0,
+        "tvd_m": 300.0,
+        "inclination_deg": 0.79,
+        "azimuth_deg": 304.1,
+        "dls_deg_30m": 0.5780487804879019
+      },
+      {
+        "md_m": 355.0,
+        "tvd_m": 355.0,
+        "inclination_deg": 0.53,
+        "azimuth_deg": 307.0,
+        "dls_deg_30m": 0.14293861395037263
+      },
+      {
+        "md_m": 441.0,
+        "tvd_m": 440.99,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 1.45,
+        "dls_deg_30m": 0.1513572653601965
+      },
+      {
+        "md_m": 528.0,
+        "tvd_m": 527.99,
+        "inclination_deg": 0.09,
+        "azimuth_deg": 14.87,
+        "dls_deg_30m": 0.05990269019167676
+      },
+      {
+        "md_m": 614.0,
+        "tvd_m": 613.99,
+        "inclination_deg": 0.18,
+        "azimuth_deg": 103.46,
+        "dls_deg_30m": 0.06950770047554336
+      },
+      {
+        "md_m": 700.0,
+        "tvd_m": 699.99,
+        "inclination_deg": 0.18,
+        "azimuth_deg": 95.02,
+        "dls_deg_30m": 0.009241057761544902
+      },
+      {
+        "md_m": 788.0,
+        "tvd_m": 787.99,
+        "inclination_deg": 0.09,
+        "azimuth_deg": 102.49,
+        "dls_deg_30m": 0.03119825987010937
+      },
+      {
+        "md_m": 875.0,
+        "tvd_m": 874.99,
+        "inclination_deg": 0.18,
+        "azimuth_deg": 116.82,
+        "dls_deg_30m": 0.03290906147771402
+      },
+      {
+        "md_m": 961.0,
+        "tvd_m": 960.99,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 57.93,
+        "dls_deg_30m": 0.07927000715582586
+      },
+      {
+        "md_m": 1049.0,
+        "tvd_m": 1048.99,
+        "inclination_deg": 0.35,
+        "azimuth_deg": 66.81,
+        "dls_deg_30m": 0.034567352398017705
+      },
+      {
+        "md_m": 1136.0,
+        "tvd_m": 1135.99,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 98.71,
+        "dls_deg_30m": 0.0650499835705577
+      },
+      {
+        "md_m": 1222.0,
+        "tvd_m": 1221.99,
+        "inclination_deg": 0.44,
+        "azimuth_deg": 102.32,
+        "dls_deg_30m": 0.06322908031077544
+      },
+      {
+        "md_m": 1310.0,
+        "tvd_m": 1309.98,
+        "inclination_deg": 0.7,
+        "azimuth_deg": 67.34,
+        "dls_deg_30m": 0.1441831353600569
+      },
+      {
+        "md_m": 1393.0,
+        "tvd_m": 1392.98,
+        "inclination_deg": 0.62,
+        "azimuth_deg": 76.75,
+        "dls_deg_30m": 0.04860015714540932
+      },
+      {
+        "md_m": 1483.0,
+        "tvd_m": 1482.97,
+        "inclination_deg": 0.44,
+        "azimuth_deg": 80.26,
+        "dls_deg_30m": 0.06094026885176021
+      },
+      {
+        "md_m": 1571.0,
+        "tvd_m": 1570.97,
+        "inclination_deg": 0.44,
+        "azimuth_deg": 65.58,
+        "dls_deg_30m": 0.038326744593285125
+      },
+      {
+        "md_m": 1657.0,
+        "tvd_m": 1656.97,
+        "inclination_deg": 0.35,
+        "azimuth_deg": 77.44,
+        "dls_deg_30m": 0.04225809023061413
+      },
+      {
+        "md_m": 1744.0,
+        "tvd_m": 1743.97,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 58.37,
+        "dls_deg_30m": 0.046376489573051675
+      },
+      {
+        "md_m": 1831.0,
+        "tvd_m": 1830.97,
+        "inclination_deg": 0.18,
+        "azimuth_deg": 86.5,
+        "dls_deg_30m": 0.04555898160743249
+      },
+      {
+        "md_m": 1918.0,
+        "tvd_m": 1917.96,
+        "inclination_deg": 0.35,
+        "azimuth_deg": 102.76,
+        "dls_deg_30m": 0.06352679021010421
+      },
+      {
+        "md_m": 2006.0,
+        "tvd_m": 2005.96,
+        "inclination_deg": 0.18,
+        "azimuth_deg": 128.95,
+        "dls_deg_30m": 0.06972875194573848
+      },
+      {
+        "md_m": 2090.0,
+        "tvd_m": 2089.96,
+        "inclination_deg": 0.44,
+        "azimuth_deg": 84.83,
+        "dls_deg_30m": 0.11967588622807807
+      },
+      {
+        "md_m": 2174.0,
+        "tvd_m": 2173.96,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 67.95,
+        "dls_deg_30m": 0.0734167374812965
+      },
+      {
+        "md_m": 2202.0,
+        "tvd_m": 2201.96,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 67.95,
+        "dls_deg_30m": 9.147574781267077e-07
+      }
+    ],
+    "lithology": [
+      {
+        "top_md_m": 259.0,
+        "base_md_m": 915.0,
+        "lithology": "Mudstone/Shales",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 915.0,
+        "base_md_m": 1045.0,
+        "lithology": "Limestone",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 1045.0,
+        "base_md_m": 1345.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 1345.0,
+        "base_md_m": 1560.0,
+        "lithology": "Shale/Marls/Sand",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 1560.0,
+        "base_md_m": 2101.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 2101.0,
+        "base_md_m": 2111.0,
+        "lithology": "Reservatorio 1",
+        "is_seal": false,
+        "is_flow_zone": true
+      },
+      {
+        "top_md_m": 2111.0,
+        "base_md_m": 2124.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 2124.0,
+        "base_md_m": 2130.0,
+        "lithology": "Reservatorio 2",
+        "is_seal": false,
+        "is_flow_zone": true
+      },
+      {
+        "top_md_m": 2130.0,
+        "base_md_m": 2131.5,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 2131.5,
+        "base_md_m": 2141.0,
+        "lithology": "Reservatorio 3",
+        "is_seal": false,
+        "is_flow_zone": true
+      },
+      {
+        "top_md_m": 2141.0,
+        "base_md_m": 2202.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      }
+    ],
+    "pore_pressure_points": [],
+    "integrity_tests": [],
+    "digital_logs": [],
+    "geomechanics_params": {
+      "grid_step_m": 2.0,
+      "overburden_top_model": "amoco",
+      "fracture_model": "litologia_poisson"
+    },
+    "plug_criteria": {
+      "influx_density_ppg": 1.6,
+      "safety_margin_ppg": 0.5,
+      "min_window_thickness_md_m": 30.0,
+      "require_above_reservoir": true,
+      "use_multi_zone_envelope": true,
+      "apply_lithology_seal_filter": true,
+      "apply_dls_filter": true
+    }
+  },
+  "expected": {
+    "schema_version": "1.0.0",
+    "data_tier_used": "level_1_tabular",
+    "well_metadata": {
+      "well_name": "1-SPS-56",
+      "environment": "offshore",
+      "depth_reference": "RKB",
+      "air_gap_m": 25.0,
+      "water_depth_m": 234.0,
+      "fluid_density_gcc": 1.025
+    },
+    "parameters_used": {
+      "overburden_top_model": "amoco",
+      "fracture_model": "litologia_poisson",
+      "poisson_ratio": 0.33,
+      "stress_ratio_k": 0.5,
+      "influx_density_ppg": 1.6,
+      "safety_margin_ppg": 0.5,
+      "min_safety_factor": null,
+      "min_window_thickness_md_m": 30.0,
+      "require_above_reservoir": true,
+      "require_above_all_flow_zones": false,
+      "apply_lithology_seal_filter": true,
+      "apply_dls_filter": true,
+      "max_dls_deg_30m": 3.0
+    },
+    "geomechanical_ceiling": {
+      "exists": true,
+      "min_safe_md_m": 1309.44,
+      "min_safe_tvd_m": 1309.42,
+      "crossing_grad_ppg": 13.256,
+      "limiting_flow_zone": "Reservatorio 3",
+      "safety_margin_ppg": 0.5
+    },
+    "flow_zones_evaluated": [
+      {
+        "zone_id": "Reservatorio 1",
+        "top_md_m": 2101.0,
+        "top_tvd_m": 2100.96,
+        "reservoir_pp_ppg": 8.4523,
+        "reservoir_p_psi": 3025.94,
+        "pressure_source": "perfil_grad_poros",
+        "source": "Tabela geológica (MD 2101.0 m)"
+      },
+      {
+        "zone_id": "Reservatorio 2",
+        "top_md_m": 2124.0,
+        "top_tvd_m": 2123.96,
+        "reservoir_pp_ppg": 8.4534,
+        "reservoir_p_psi": 3059.46,
+        "pressure_source": "perfil_grad_poros",
+        "source": "Tabela geológica (MD 2124.0 m)"
+      },
+      {
+        "zone_id": "Reservatorio 3",
+        "top_md_m": 2131.5,
+        "top_tvd_m": 2131.46,
+        "reservoir_pp_ppg": 8.4537,
+        "reservoir_p_psi": 3070.39,
+        "pressure_source": "perfil_grad_poros",
+        "source": "Tabela geológica (MD 2131.5 m)"
+      }
+    ],
+    "approved_geo_windows": [
+      {
+        "top_md_m": 1311.0,
+        "base_md_m": 2099.0,
+        "thickness_md_m": 788.0,
+        "top_tvd_m": 1310.98,
+        "base_tvd_m": 2098.96,
+        "thickness_tvd_m": 787.98,
+        "min_margin_ppg": 0.515,
+        "mean_margin_ppg": 3.785,
+        "min_margin_psi": 115.0,
+        "min_safety_factor": 1.04,
+        "max_grad_pip_ppg": 12.743,
+        "min_grad_frat_ppg": 13.258,
+        "max_dls_deg_30m": 0.143,
+        "all_seal_lithology": true,
+        "limiting_flow_zone": "Reservatorio 3"
+      }
+    ],
+    "fit_lot_audit": {
+      "records": [],
+      "all_consistent": null
+    },
+    "summary": {
+      "sample_count": 977,
+      "md_min_m": 259.0,
+      "md_max_m": 2202.0,
+      "tvd_min_m": 259.0,
+      "tvd_max_m": 2201.96,
+      "obg_median_ppg": 17.295,
+      "pp_median_ppg": 8.381,
+      "fg_median_ppg": 13.15,
+      "approved_windows_count": 1,
+      "total_approved_md_m": 788.0
+    },
+    "sample_profile_checkpoints": [
+      {
+        "md_m": 259.0,
+        "tvd_m": 259.0,
+        "tvd_bml_m": 0.0,
+        "dls_deg_30m": 0.0,
+        "lithology": "Mudstone/Shales",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 7.7284,
+        "grad_obg_ppg": 7.7284,
+        "grad_pp_ppg": 7.7284,
+        "grad_fg_ppg": 7.7284,
+        "grad_pip_ppg": 58.003,
+        "margin_ppg": -50.2747,
+        "margin_psi": -2218.8,
+        "safety_factor": 0.1332,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatorio 3",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 747.0,
+        "tvd_m": 746.99,
+        "tvd_bml_m": 487.99,
+        "dls_deg_30m": 0.021,
+        "lithology": "Mudstone/Shales",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.2678,
+        "grad_obg_ppg": 15.4915,
+        "grad_pp_ppg": 8.2678,
+        "grad_fg_ppg": 12.1574,
+        "grad_pip_ppg": 21.1563,
+        "margin_ppg": -8.9989,
+        "margin_psi": -1145.44,
+        "safety_factor": 0.5746,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatorio 3",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 1235.0,
+        "tvd_m": 1234.989,
+        "tvd_bml_m": 975.989,
+        "dls_deg_30m": 0.075,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.3809,
+        "grad_obg_ppg": 17.2952,
+        "grad_pp_ppg": 8.3809,
+        "grad_fg_ppg": 13.1809,
+        "grad_pip_ppg": 13.4288,
+        "margin_ppg": -0.2478,
+        "margin_psi": -52.16,
+        "safety_factor": 0.9815,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatorio 3",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 1721.0,
+        "tvd_m": 1720.97,
+        "tvd_bml_m": 1461.97,
+        "dls_deg_30m": 0.045,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.4298,
+        "grad_obg_ppg": 18.5241,
+        "grad_pp_ppg": 8.4298,
+        "grad_fg_ppg": 13.8652,
+        "grad_pip_ppg": 10.0885,
+        "margin_ppg": 3.7767,
+        "margin_psi": 1107.54,
+        "safety_factor": 1.3744,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatorio 3",
+        "geo_approved": true,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 2202.0,
+        "tvd_m": 2201.96,
+        "tvd_bml_m": 1942.96,
+        "dls_deg_30m": 0.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.4569,
+        "grad_obg_ppg": 18.7476,
+        "grad_pp_ppg": 8.4569,
+        "grad_fg_ppg": 13.9981,
+        "grad_pip_ppg": null,
+        "margin_ppg": null,
+        "margin_psi": null,
+        "safety_factor": null,
+        "above_reservoir": false,
+        "limiting_flow_zone": null,
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      }
+    ],
+    "warnings": []
+  }
+}

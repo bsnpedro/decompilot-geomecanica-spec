@@ -1,0 +1,675 @@
+{
+  "description": "Poço real offshore 7-BAN-1-SPS no Nível 2 (sem LAS/DLIS): trajetória + tabela geológica (2 zonas de fluxo) + 2 ensaios reais de FIT.",
+  "input": {
+    "schema_version": "1.0.0",
+    "mode": "auto",
+    "well": {
+      "well_name": "7-BAN-1-SPS",
+      "environment": "offshore",
+      "depth_reference": "RKB",
+      "air_gap_m": 25.0,
+      "water_depth_m": 236.0,
+      "fluid_density_gcc": null
+    },
+    "trajectory": [
+      {
+        "md_m": 261.0,
+        "tvd_m": 261.0,
+        "inclination_deg": 0.0,
+        "azimuth_deg": 0.0,
+        "dls_deg_30m": 0.0
+      },
+      {
+        "md_m": 324.0,
+        "tvd_m": 324.0,
+        "inclination_deg": 0.35,
+        "azimuth_deg": 125.77,
+        "dls_deg_30m": 0.16666666666646907
+      },
+      {
+        "md_m": 351.0,
+        "tvd_m": 351.0,
+        "inclination_deg": 0.62,
+        "azimuth_deg": 161.26,
+        "dls_deg_30m": 0.43536315503710565
+      },
+      {
+        "md_m": 384.0,
+        "tvd_m": 384.0,
+        "inclination_deg": 0.2,
+        "azimuth_deg": 207.94,
+        "dls_deg_30m": 0.4583957206122531
+      },
+      {
+        "md_m": 411.0,
+        "tvd_m": 411.0,
+        "inclination_deg": 0.53,
+        "azimuth_deg": 159.48,
+        "dls_deg_30m": 0.4718143290134135
+      },
+      {
+        "md_m": 439.0,
+        "tvd_m": 439.0,
+        "inclination_deg": 0.41,
+        "azimuth_deg": 166.02,
+        "dls_deg_30m": 0.14063111748446072
+      },
+      {
+        "md_m": 470.0,
+        "tvd_m": 470.0,
+        "inclination_deg": 0.44,
+        "azimuth_deg": 180.9,
+        "dls_deg_30m": 0.11033501563175746
+      },
+      {
+        "md_m": 488.0,
+        "tvd_m": 497.99,
+        "inclination_deg": 0.5,
+        "azimuth_deg": 173.04,
+        "dls_deg_30m": 0.14656843818233706
+      },
+      {
+        "md_m": 527.0,
+        "tvd_m": 526.99,
+        "inclination_deg": 0.42,
+        "azimuth_deg": 187.02,
+        "dls_deg_30m": 0.10558400803374127
+      },
+      {
+        "md_m": 556.0,
+        "tvd_m": 555.99,
+        "inclination_deg": 0.31,
+        "azimuth_deg": 148.82,
+        "dls_deg_30m": 0.26948664384953386
+      },
+      {
+        "md_m": 585.0,
+        "tvd_m": 584.99,
+        "inclination_deg": 0.4,
+        "azimuth_deg": 163.72,
+        "dls_deg_30m": 0.1326343627711462
+      },
+      {
+        "md_m": 614.0,
+        "tvd_m": 613.99,
+        "inclination_deg": 0.48,
+        "azimuth_deg": 160.03,
+        "dls_deg_30m": 0.08775480059365583
+      },
+      {
+        "md_m": 642.0,
+        "tvd_m": 641.99,
+        "inclination_deg": 0.12,
+        "azimuth_deg": 107.0,
+        "dls_deg_30m": 0.44887471082369645
+      },
+      {
+        "md_m": 671.0,
+        "tvd_m": 670.99,
+        "inclination_deg": 0.17,
+        "azimuth_deg": 181.85,
+        "dls_deg_30m": 0.18688670547183037
+      },
+      {
+        "md_m": 683.0,
+        "tvd_m": 682.99,
+        "inclination_deg": 0.06,
+        "azimuth_deg": 290.11,
+        "dls_deg_30m": 0.4930258195856568
+      },
+      {
+        "md_m": 697.0,
+        "tvd_m": 696.99,
+        "inclination_deg": 0.25,
+        "azimuth_deg": 74.93,
+        "dls_deg_30m": 0.6450689602113061
+      },
+      {
+        "md_m": 727.0,
+        "tvd_m": 726.99,
+        "inclination_deg": 0.28,
+        "azimuth_deg": 73.73,
+        "dls_deg_30m": 0.030507443278592814
+      },
+      {
+        "md_m": 754.0,
+        "tvd_m": 753.99,
+        "inclination_deg": 0.31,
+        "azimuth_deg": 88.76,
+        "dls_deg_30m": 0.09188542182977404
+      },
+      {
+        "md_m": 784.0,
+        "tvd_m": 783.99,
+        "inclination_deg": 0.33,
+        "azimuth_deg": 64.28,
+        "dls_deg_30m": 0.13708441171830893
+      },
+      {
+        "md_m": 813.0,
+        "tvd_m": 812.99,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 73.17,
+        "dls_deg_30m": 0.08631231065840062
+      },
+      {
+        "md_m": 841.0,
+        "tvd_m": 840.99,
+        "inclination_deg": 0.41,
+        "azimuth_deg": 96.45,
+        "dls_deg_30m": 0.2139040163876901
+      },
+      {
+        "md_m": 870.0,
+        "tvd_m": 869.99,
+        "inclination_deg": 0.39,
+        "azimuth_deg": 87.39,
+        "dls_deg_30m": 0.06853997828026862
+      },
+      {
+        "md_m": 901.0,
+        "tvd_m": 900.99,
+        "inclination_deg": 0.38,
+        "azimuth_deg": 91.5,
+        "dls_deg_30m": 0.028416760436466612
+      },
+      {
+        "md_m": 928.0,
+        "tvd_m": 927.99,
+        "inclination_deg": 0.39,
+        "azimuth_deg": 77.64,
+        "dls_deg_30m": 0.1038152889763134
+      },
+      {
+        "md_m": 956.0,
+        "tvd_m": 955.99,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 86.56,
+        "dls_deg_30m": 0.1490506117213305
+      },
+      {
+        "md_m": 985.0,
+        "tvd_m": 984.99,
+        "inclination_deg": 0.26,
+        "azimuth_deg": 66.1,
+        "dls_deg_30m": 0.09553625551065967
+      },
+      {
+        "md_m": 1014.0,
+        "tvd_m": 1013.99,
+        "inclination_deg": 0.35,
+        "azimuth_deg": 79.47,
+        "dls_deg_30m": 0.11809736484514699
+      },
+      {
+        "md_m": 1044.0,
+        "tvd_m": 1043.99,
+        "inclination_deg": 0.36,
+        "azimuth_deg": 70.82,
+        "dls_deg_30m": 0.05446407002394055
+      },
+      {
+        "md_m": 1071.0,
+        "tvd_m": 1070.98,
+        "inclination_deg": 0.25,
+        "azimuth_deg": 92.87,
+        "dls_deg_30m": 0.1766131885141688
+      },
+      {
+        "md_m": 1096.0,
+        "tvd_m": 1095.98,
+        "inclination_deg": 0.36,
+        "azimuth_deg": 67.08,
+        "dls_deg_30m": 0.20794582090306804
+      },
+      {
+        "md_m": 1127.0,
+        "tvd_m": 1126.98,
+        "inclination_deg": 0.22,
+        "azimuth_deg": 65.07,
+        "dls_deg_30m": 0.1358202947260974
+      },
+      {
+        "md_m": 1156.0,
+        "tvd_m": 1155.98,
+        "inclination_deg": 0.31,
+        "azimuth_deg": 55.32,
+        "dls_deg_30m": 0.10381043502801422
+      },
+      {
+        "md_m": 1186.0,
+        "tvd_m": 1185.98,
+        "inclination_deg": 0.31,
+        "azimuth_deg": 71.23,
+        "dls_deg_30m": 0.08580467747898138
+      },
+      {
+        "md_m": 1216.0,
+        "tvd_m": 1215.98,
+        "inclination_deg": 0.25,
+        "azimuth_deg": 65.43,
+        "dls_deg_30m": 0.06628336067894317
+      },
+      {
+        "md_m": 1273.0,
+        "tvd_m": 1272.98,
+        "inclination_deg": 0.4,
+        "azimuth_deg": 79.83,
+        "dls_deg_30m": 0.08929285903643258
+      },
+      {
+        "md_m": 1300.0,
+        "tvd_m": 1299.98,
+        "inclination_deg": 0.41,
+        "azimuth_deg": 71.91,
+        "dls_deg_30m": 0.063134194925995
+      },
+      {
+        "md_m": 1329.0,
+        "tvd_m": 1328.98,
+        "inclination_deg": 0.43,
+        "azimuth_deg": 81.45,
+        "dls_deg_30m": 0.07514307358328676
+      },
+      {
+        "md_m": 1358.0,
+        "tvd_m": 1357.98,
+        "inclination_deg": 0.31,
+        "azimuth_deg": 100.59,
+        "dls_deg_30m": 0.17658287332620534
+      },
+      {
+        "md_m": 1388.0,
+        "tvd_m": 1387.98,
+        "inclination_deg": 0.25,
+        "azimuth_deg": 86.0,
+        "dls_deg_30m": 0.09272660367289642
+      },
+      {
+        "md_m": 1416.0,
+        "tvd_m": 1415.98,
+        "inclination_deg": 0.28,
+        "azimuth_deg": 77.12,
+        "dls_deg_30m": 0.05440130209366777
+      },
+      {
+        "md_m": 2048.0,
+        "tvd_m": 2047.97,
+        "inclination_deg": 0.39,
+        "azimuth_deg": 76.37,
+        "dls_deg_30m": 0.005225554536000366
+      },
+      {
+        "md_m": 2077.0,
+        "tvd_m": 2076.97,
+        "inclination_deg": 0.5,
+        "azimuth_deg": 80.55,
+        "dls_deg_30m": 0.11857079975801407
+      },
+      {
+        "md_m": 2104.0,
+        "tvd_m": 2103.97,
+        "inclination_deg": 0.39,
+        "azimuth_deg": 71.44,
+        "dls_deg_30m": 0.14495333400403243
+      },
+      {
+        "md_m": 2133.0,
+        "tvd_m": 2132.97,
+        "inclination_deg": 0.33,
+        "azimuth_deg": 93.49,
+        "dls_deg_30m": 0.1549200542647592
+      },
+      {
+        "md_m": 2161.0,
+        "tvd_m": 2160.97,
+        "inclination_deg": 0.31,
+        "azimuth_deg": 66.82,
+        "dls_deg_30m": 0.15952376958723705
+      },
+      {
+        "md_m": 2183.0,
+        "tvd_m": 2182.96,
+        "inclination_deg": 0.4,
+        "azimuth_deg": 62.87,
+        "dls_deg_30m": 0.1271118709031834
+      },
+      {
+        "md_m": 2213.0,
+        "tvd_m": 2212.96,
+        "inclination_deg": 0.41,
+        "azimuth_deg": 60.36,
+        "dls_deg_30m": 0.02036369674671447
+      }
+    ],
+    "lithology": [
+      {
+        "top_md_m": 261.0,
+        "base_md_m": 913.0,
+        "lithology": "Mudstone/Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 913.0,
+        "base_md_m": 1035.0,
+        "lithology": "Marl",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 1035.0,
+        "base_md_m": 1360.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 1360.0,
+        "base_md_m": 1790.0,
+        "lithology": "Shale/Marls/Sand",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 1790.0,
+        "base_md_m": 2073.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 2073.0,
+        "base_md_m": 2092.0,
+        "lithology": "Reservatório 1",
+        "is_seal": false,
+        "is_flow_zone": true
+      },
+      {
+        "top_md_m": 2092.0,
+        "base_md_m": 2113.0,
+        "lithology": "Shale",
+        "is_seal": true,
+        "is_flow_zone": false
+      },
+      {
+        "top_md_m": 2113.0,
+        "base_md_m": 2117.0,
+        "lithology": "Reservatório 2",
+        "is_seal": false,
+        "is_flow_zone": true
+      },
+      {
+        "top_md_m": 2117.0,
+        "base_md_m": 2213.0,
+        "lithology": "Shale/Marl",
+        "is_seal": true,
+        "is_flow_zone": false
+      }
+    ],
+    "pore_pressure_points": [],
+    "integrity_tests": [
+      {
+        "well_id": "7-BAN-1-SPS",
+        "test_id": "FIT-2013-03-27",
+        "test_type": "FIT",
+        "md_m": 686.0,
+        "tvd_m": 685.99,
+        "emw_ppg": 10.53,
+        "source": "Relatório real de FIT do poço 7-BAN-1-SPS; valores do resumo e da tabela transcritos na solicitação do usuário (arquivo original não localizado no workspace)."
+      },
+      {
+        "well_id": "7-BAN-1-SPS",
+        "test_id": "FIT-2013-04-11",
+        "test_type": "FIT",
+        "md_m": 2039.0,
+        "tvd_m": 2038.97,
+        "emw_ppg": 10.92,
+        "source": "Relatório real de FIT do poço 7-BAN-1-SPS; valores do resumo e da tabela transcritos na solicitação do usuário (arquivo original não localizado no workspace)."
+      }
+    ],
+    "digital_logs": [],
+    "geomechanics_params": {
+      "grid_step_m": 2.0,
+      "overburden_top_model": "amoco",
+      "fracture_model": "litologia_poisson"
+    },
+    "plug_criteria": {
+      "influx_density_ppg": 1.6,
+      "safety_margin_ppg": 0.5,
+      "min_window_thickness_md_m": 30.0,
+      "require_above_reservoir": true,
+      "use_multi_zone_envelope": true,
+      "apply_lithology_seal_filter": true,
+      "apply_dls_filter": true
+    }
+  },
+  "expected": {
+    "schema_version": "1.0.0",
+    "data_tier_used": "level_2_pdf_hybrid",
+    "well_metadata": {
+      "well_name": "7-BAN-1-SPS",
+      "environment": "offshore",
+      "depth_reference": "RKB",
+      "air_gap_m": 25.0,
+      "water_depth_m": 236.0,
+      "fluid_density_gcc": 1.025
+    },
+    "parameters_used": {
+      "overburden_top_model": "amoco",
+      "fracture_model": "litologia_poisson",
+      "poisson_ratio": 0.33,
+      "stress_ratio_k": 0.5,
+      "influx_density_ppg": 1.6,
+      "safety_margin_ppg": 0.5,
+      "min_safety_factor": null,
+      "min_window_thickness_md_m": 30.0,
+      "require_above_reservoir": true,
+      "require_above_all_flow_zones": false,
+      "apply_lithology_seal_filter": true,
+      "apply_dls_filter": true,
+      "max_dls_deg_30m": 3.0
+    },
+    "geomechanical_ceiling": {
+      "exists": true,
+      "min_safe_md_m": 1307.25,
+      "min_safe_tvd_m": 1307.23,
+      "crossing_grad_ppg": 13.177,
+      "limiting_flow_zone": "Reservatório 2",
+      "safety_margin_ppg": 0.5
+    },
+    "flow_zones_evaluated": [
+      {
+        "zone_id": "Reservatório 1",
+        "top_md_m": 2073.0,
+        "top_tvd_m": 2072.97,
+        "reservoir_pp_ppg": 8.4509,
+        "reservoir_p_psi": 2985.14,
+        "pressure_source": "perfil_grad_poros",
+        "source": "Tabela geológica (MD 2073.0 m)"
+      },
+      {
+        "zone_id": "Reservatório 2",
+        "top_md_m": 2113.0,
+        "top_tvd_m": 2112.97,
+        "reservoir_pp_ppg": 8.4528,
+        "reservoir_p_psi": 3043.44,
+        "pressure_source": "perfil_grad_poros",
+        "source": "Tabela geológica (MD 2113.0 m)"
+      }
+    ],
+    "approved_geo_windows": [
+      {
+        "top_md_m": 1309.0,
+        "base_md_m": 2071.0,
+        "thickness_md_m": 762.0,
+        "top_tvd_m": 1308.98,
+        "base_tvd_m": 2070.97,
+        "thickness_tvd_m": 761.99,
+        "min_margin_ppg": 0.517,
+        "mean_margin_ppg": 4.234,
+        "min_margin_psi": 115.2,
+        "min_safety_factor": 1.041,
+        "max_grad_pip_ppg": 12.662,
+        "min_grad_frat_ppg": 13.179,
+        "max_dls_deg_30m": 0.174,
+        "all_seal_lithology": true,
+        "limiting_flow_zone": "Reservatório 2"
+      }
+    ],
+    "fit_lot_audit": {
+      "records": [
+        {
+          "Poço": "7-BAN-1-SPS",
+          "Ensaio": "FIT-2013-03-27",
+          "Tipo": "FIT",
+          "TVD (m)": 685.99,
+          "EMW Ensaio (ppg)": 10.53,
+          "Grad_Fratura Modelo (ppg)": 11.931,
+          "Grad_Poros Modelo (ppg)": 8.242,
+          "Delta (FG - Ensaio) (ppg)": 1.401,
+          "Consistente": true,
+          "Status": "CONSISTENTE (FG >= FIT)"
+        },
+        {
+          "Poço": "7-BAN-1-SPS",
+          "Ensaio": "FIT-2013-04-11",
+          "Tipo": "FIT",
+          "TVD (m)": 2038.97,
+          "EMW Ensaio (ppg)": 10.92,
+          "Grad_Fratura Modelo (ppg)": 14.176,
+          "Grad_Poros Modelo (ppg)": 8.449,
+          "Delta (FG - Ensaio) (ppg)": 3.256,
+          "Consistente": true,
+          "Status": "CONSISTENTE (FG >= FIT)"
+        }
+      ],
+      "all_consistent": true
+    },
+    "summary": {
+      "sample_count": 980,
+      "md_min_m": 261.0,
+      "md_max_m": 2213.0,
+      "tvd_min_m": 261.0,
+      "tvd_max_m": 2212.96,
+      "obg_median_ppg": 17.153,
+      "pp_median_ppg": 8.382,
+      "fg_median_ppg": 13.077,
+      "approved_windows_count": 1,
+      "total_approved_md_m": 762.0
+    },
+    "sample_profile_checkpoints": [
+      {
+        "md_m": 261.0,
+        "tvd_m": 261.0,
+        "tvd_bml_m": 0.0,
+        "dls_deg_30m": 0.0,
+        "lithology": "Mudstone/Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 7.7347,
+        "grad_obg_ppg": 7.7347,
+        "grad_pp_ppg": 7.7347,
+        "grad_fg_ppg": 7.7347,
+        "grad_pip_ppg": 57.0782,
+        "margin_ppg": -49.3435,
+        "margin_psi": -2194.52,
+        "safety_factor": 0.1355,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatório 2",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 751.0,
+        "tvd_m": 750.99,
+        "tvd_bml_m": 489.99,
+        "dls_deg_30m": 0.085,
+        "lithology": "Mudstone/Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.2693,
+        "grad_obg_ppg": 15.4839,
+        "grad_pp_ppg": 8.2693,
+        "grad_fg_ppg": 12.1541,
+        "grad_pip_ppg": 20.881,
+        "margin_ppg": -8.7269,
+        "margin_psi": -1116.77,
+        "safety_factor": 0.5821,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatório 2",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 1241.0,
+        "tvd_m": 1240.98,
+        "tvd_bml_m": 979.98,
+        "dls_deg_30m": 0.076,
+        "lithology": "Shale",
+        "is_seal": true,
+        "rhob_gcc": 2.35,
+        "grad_hydro_ppg": 8.3817,
+        "grad_obg_ppg": 17.1548,
+        "grad_pp_ppg": 8.3817,
+        "grad_fg_ppg": 13.1057,
+        "grad_pip_ppg": 13.268,
+        "margin_ppg": -0.1624,
+        "margin_psi": -34.34,
+        "safety_factor": 0.9878,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatório 2",
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 1729.0,
+        "tvd_m": 1728.975,
+        "tvd_bml_m": 1467.975,
+        "dls_deg_30m": 0.03,
+        "lithology": "Shale/Marls/Sand",
+        "is_seal": true,
+        "rhob_gcc": 2.9,
+        "grad_hydro_ppg": 8.4304,
+        "grad_obg_ppg": 18.8291,
+        "grad_pp_ppg": 8.4304,
+        "grad_fg_ppg": 15.3629,
+        "grad_pip_ppg": 9.9748,
+        "margin_ppg": 5.3881,
+        "margin_psi": 1587.42,
+        "safety_factor": 1.5402,
+        "above_reservoir": true,
+        "limiting_flow_zone": "Reservatório 2",
+        "geo_approved": true,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      },
+      {
+        "md_m": 2213.0,
+        "tvd_m": 2212.96,
+        "tvd_bml_m": 1951.96,
+        "dls_deg_30m": 0.02,
+        "lithology": "Shale/Marl",
+        "is_seal": true,
+        "rhob_gcc": 2.4,
+        "grad_hydro_ppg": 8.4574,
+        "grad_obg_ppg": 19.1308,
+        "grad_pp_ppg": 8.4574,
+        "grad_fg_ppg": 14.2046,
+        "grad_pip_ppg": null,
+        "margin_ppg": null,
+        "margin_psi": null,
+        "safety_factor": null,
+        "above_reservoir": false,
+        "limiting_flow_zone": null,
+        "geo_approved": false,
+        "obg_source": "LITOLOGIA_DENSIDADE",
+        "pp_source": "HIDROSTATICO"
+      }
+    ],
+    "warnings": []
+  }
+}
